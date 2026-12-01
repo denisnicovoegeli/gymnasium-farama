@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+
+# IDE (persönliche PyCharm-Einstellungen)
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Grosse Artefakte (Modelle > 10 MB nicht committen)
+*.zip
+*.pt
+*.pth
+results/models/

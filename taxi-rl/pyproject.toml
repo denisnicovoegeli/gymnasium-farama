@@ -1,0 +1,24 @@
+[project]
+name = "taxi-rl"
+version = "0.1.0"
+description = "RL-Projekt Taxi (FHNW, Modul Reinforcement Learning)"
+requires-python = ">=3.12"
+# Gleiche Mindestversionen wie requirements.txt (für pip-Nutzer). Beide synchron halten.
+dependencies = [
+    "gymnasium[toy-text]>=1.3.0",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "matplotlib>=3.8",
+    "pytest>=8.0",
+    "stable-baselines3>=2.3",
+    "torch>=2.2",
+    "imageio>=2.34",
+    "tqdm>=4.66",
+]
+
+[tool.uv]
+package = false  # Kein installierbares Paket, nur ein Projekt mit Abhängigkeiten
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

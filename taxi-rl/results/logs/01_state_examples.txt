@@ -1,0 +1,100 @@
+Legende: T = Taxi leer, X = Taxi mit Passagier, p = wartender Passagier, z = Ziel
+
+Nach reset(seed=42):
+Zustand 386: Taxi bei (Zeile 3, Spalte 4), Passagier G, Ziel Y
++---------+
+|R: | : :p|
+| : | : : |
+| : : : : |
+| | : | :T|
+|z| : |B: |
++---------+
+
+
+Aktion Nord -> Reward -1, terminated=False, action_mask=[1, 1, 0, 1, 0, 0]
+Zustand 286: Taxi bei (Zeile 2, Spalte 4), Passagier G, Ziel Y
++---------+
+|R: | : :p|
+| : | : : |
+| : : : :T|
+| | : | : |
+|z| : |B: |
++---------+
+  (North)
+
+Aktion Nord -> Reward -1, terminated=False, action_mask=[1, 1, 0, 1, 0, 0]
+Zustand 186: Taxi bei (Zeile 1, Spalte 4), Passagier G, Ziel Y
++---------+
+|R: | : :p|
+| : | : :T|
+| : : : : |
+| | : | : |
+|z| : |B: |
++---------+
+  (North)
+
+Aktion Nord -> Reward -1, terminated=False, action_mask=[1, 0, 0, 1, 1, 0]
+Zustand 86: Taxi bei (Zeile 0, Spalte 4), Passagier G, Ziel Y
++---------+
+|R: | : :T|
+| : | : : |
+| : : : : |
+| | : | : |
+|z| : |B: |
++---------+
+  (North)
+
+Aktion Abholen -> Reward -1, terminated=False, action_mask=[1, 0, 0, 1, 0, 1]
+Zustand 98: Taxi bei (Zeile 0, Spalte 4), Passagier im Taxi, Ziel Y
++---------+
+|R: | : :X|
+| : | : : |
+| : : : : |
+| | : | : |
+|z| : |B: |
++---------+
+  (Pickup)
+
+Aktion West -> Reward -1, terminated=False, action_mask=[1, 0, 1, 1, 0, 0]
+Zustand 78: Taxi bei (Zeile 0, Spalte 3), Passagier im Taxi, Ziel Y
++---------+
+|R: | :X:G|
+| : | : : |
+| : : : : |
+| | : | : |
+|z| : |B: |
++---------+
+  (West)
+
+Aktion Abholen -> Reward -10, terminated=False, action_mask=[1, 0, 1, 1, 0, 0]
+Zustand 78: Taxi bei (Zeile 0, Spalte 3), Passagier im Taxi, Ziel Y
++---------+
+|R: | :X:G|
+| : | : : |
+| : : : : |
+| | : | : |
+|z| : |B: |
++---------+
+  (Pickup)
+
+Aktion Süd -> Reward -1, terminated=False, action_mask=[1, 1, 1, 1, 0, 0]
+Zustand 178: Taxi bei (Zeile 1, Spalte 3), Passagier im Taxi, Ziel Y
++---------+
+|R: | : :G|
+| : | :X: |
+| : : : : |
+| | : | : |
+|z| : |B: |
++---------+
+  (South)
+
+Aktion Absetzen -> Reward -10, terminated=False, action_mask=[1, 1, 1, 1, 0, 0]
+Zustand 178: Taxi bei (Zeile 1, Spalte 3), Passagier im Taxi, Ziel Y
++---------+
+|R: | : :G|
+| : | :X: |
+| : : : : |
+| | : | : |
+|z| : |B: |
++---------+
+  (Dropoff)

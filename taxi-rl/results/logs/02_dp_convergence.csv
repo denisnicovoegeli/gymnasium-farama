@@ -1,0 +1,13 @@
+env,method,gamma,n_iterations,n_sweeps,seconds
+standard,value_iteration,0.6,19,19,0.019
+standard,policy_iteration,0.6,17,627,0.574
+standard,value_iteration,0.9,19,19,0.019
+standard,policy_iteration,0.9,17,2835,2.464
+standard,value_iteration,0.99,19,19,0.019
+standard,policy_iteration,0.99,17,29363,25.29
+rainy,value_iteration,0.6,34,34,0.055
+rainy,policy_iteration,0.6,10,372,0.581
+rainy,value_iteration,0.9,59,59,0.095
+rainy,policy_iteration,0.9,9,1467,2.273
+rainy,value_iteration,0.99,71,71,0.113
+rainy,policy_iteration,0.99,9,14743,22.651
